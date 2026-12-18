@@ -12,12 +12,12 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 |---|---|---|---|---|
 | /about-us | 2.6% (h +0%) | 3% (h +0%) | 5.9% (h +0%) | 4.9% (h +0%) |
 | /classic-car-glass | 2.8% (h +0%) | 3.1% (h +0%) | 3.3% (h +0%) | 4.8% (h +0%) |
-| /contact-us | 7% (h +0.1%) | 7.4% (h +0.1%) | 4.5% (h +0%) | 4.6% (h +0%) |
-| /get-free-quote | 9.3% (h +0.1%) | 9.4% (h +0.1%) | 7.5% (h +0%) | 6.2% (h +0%) |
+| /contact-us | 2% (h +0.1%) | 2.4% (h +0.1%) | 2% (h +0%) | 2.8% (h +0%) |
+| /get-free-quote | 1.6% (h +0.1%) | 1.8% (h +0.1%) | 2.3% (h +0%) | 3% (h +0%) |
 | / | 1.8% (h +0%) | 2.1% (h +0%) | 2.1% (h +0%) | 3% (h +0%) |
 | /services | 4% (h +0%) | 4.5% (h +0%) | 2% (h +0%) | 6.3% (h +0%) |
 
-Largest height difference: 0.1%. Worst pixel difference: 9.4% (/get-free-quote at 1280px).
+Largest height difference: 0.1%. Worst pixel difference: 6.3% (/services at 390px).
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
