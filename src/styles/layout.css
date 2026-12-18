@@ -67,14 +67,18 @@
 .o-aboutus-element_41{display:block;position:absolute;top:0px;height:307.2px;left:calc(50% + 32px);width:448px;z-index:28}
 .o-aboutus-element_41{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-aboutus-element_41 > :nth-child(1){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(1) span, .o-aboutus-element_41 > :nth-child(1) a{font-size:12.8px;line-height:19.2px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(3) span, .o-aboutus-element_41 > :nth-child(3) a{font-size:12.8px;line-height:19.2px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(5){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(5) span, .o-aboutus-element_41 > :nth-child(5) a{font-size:12.8px;line-height:19.2px;font-family:"Jost", sans-serif;font-weight:700}
 .b-aboutus-2{background-color:rgb(238, 238, 238)}
 .o-aboutus-element_48{display:block;position:absolute;top:80px;height:65.6px;left:calc(50% + -480px);width:960px;z-index:26}
 .o-aboutus-element_48{padding:0px 0px 16px 0px;box-sizing:border-box}
 .o-aboutus-element_48 > :nth-child(1){font-family:"Jost", sans-serif;font-size:38.4px;line-height:45.6px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_48 > :nth-child(1) span, .o-aboutus-element_48 > :nth-child(1) a{font-size:38.4px;line-height:45.6px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-aboutus-element_49{display:block;position:absolute;top:145.6px;height:8px;left:calc(50% + -87.2px);width:174.4px;z-index:25;background-color:rgb(34, 176, 119)}
 .o-aboutus-element_42{display:block;position:absolute;top:204px;height:208px;left:calc(50% + -480px);width:267.2px;z-index:23;background-color:rgb(255, 255, 255)}
 .o-aboutus-element_42{padding:24px 24px 24px 24px;box-sizing:border-box}
@@ -129,6 +133,7 @@
 .o-classiccarglass-element_66{display:block;position:absolute;top:0px;height:356.8px;left:calc(50% + 24px);width:448px;z-index:22}
 .o-classiccarglass-element_66{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-classiccarglass-element_66 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_66 > :nth-child(1) span, .o-classiccarglass-element_66 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-classiccarglass-element_66 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -147,6 +152,7 @@
 .o-classiccarglass-element_69{display:block;position:absolute;top:40px;height:65.6px;left:calc(50% + -480px);width:960px;z-index:20}
 .o-classiccarglass-element_69{padding:0px 0px 16px 0px;box-sizing:border-box}
 .o-classiccarglass-element_69 > :nth-child(1){font-family:"Jost", sans-serif;font-size:38.4px;line-height:45.6px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_69 > :nth-child(1) span, .o-classiccarglass-element_69 > :nth-child(1) a{font-size:38.4px;line-height:45.6px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-classiccarglass-element_70{display:block;position:absolute;top:105.6px;height:8px;left:calc(50% + -87.2px);width:174.4px;z-index:19;background-color:rgb(34, 176, 119)}
 .o-classiccarglass-element_68{display:block;position:absolute;top:155.2px;height:356.8px;left:calc(50% + -298.4px);width:597.6px;z-index:17;background-color:rgba(255, 255, 255, 0);border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(140, 140, 141)}
 .o-classiccarglass-element_68{background-color:transparent;border-width:0;box-shadow:none}
@@ -173,6 +179,7 @@
 .o-contactus-element_72{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-contactus-element_72{display:flex;flex-direction:column;justify-content:center}
 .o-contactus-element_72 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(1) span, .o-contactus-element_72 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(2){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:6.4px;margin-bottom:6.4px;border-top:0.8px inset rgb(128, 128, 128);border-bottom:0.8px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -183,6 +190,7 @@
 .o-contactus-element_72 > :nth-child(9){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:6.4px;margin-bottom:6.4px;border-top:0.8px inset rgb(128, 128, 128);border-bottom:0.8px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(10){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(11){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(11) span, .o-contactus-element_72 > :nth-child(11) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(12){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(13){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(14){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -190,6 +198,7 @@
 .o-contactus-element_74{display:block;position:absolute;top:69.6px;height:54.4px;left:calc(50% + 38.4px);width:392px;z-index:19}
 .o-contactus-element_74{padding:16px 0px 16px 0px;box-sizing:border-box}
 .o-contactus-element_74 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_74 > :nth-child(1) span, .o-contactus-element_74 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_73{display:block;position:absolute;top:124px;height:824.8px;left:calc(50% + 38.4px);width:392px;z-index:18;background-color:rgb(255, 255, 255);border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(204, 204, 204)}
 .o-contactus-element_73{background-color:transparent;border-width:0;box-shadow:none}
 .o-contactus-element_73 .ff-0{position:absolute;left:0px;top:35.2px;width:392px;height:29.6px;margin:0;box-sizing:border-box;background-color:rgb(255, 255, 255);border-width:0.8px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:4px 4px 4px 4px;font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0;margin-bottom:0}
@@ -239,17 +248,19 @@
 .o-getfreequote-element_89 .fs{position:absolute;left:210.4px;top:321.6px;width:59.2px;height:35.2px;margin:0;box-sizing:border-box;background-color:rgb(34, 176, 119);border-width:0px;border-style:none;border-color:rgb(51, 51, 51);border-radius:0px;padding:8px 16px 8px 16px;font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(255, 255, 255);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .site-footer.f-getfreequote{height:244px}
 .b-home-0{display:block;position:relative;height:560px}
-.b-home-1{display:block;position:relative;height:153.6px}
-.b-home-2{display:block;position:relative;height:512.8px}
-.b-home-3{display:block;position:relative;height:691.2px}
-.b-home-4{display:block;position:relative;height:65.6px}
-.b-home-5{display:block;position:relative;height:102.4px}
-.b-home-6{display:block;position:relative;height:467.2px}
+.b-home-1{display:block;position:relative;height:73.6px}
+.b-home-2{display:block;position:relative;height:80px}
+.b-home-3{display:block;position:relative;height:512.8px}
+.b-home-4{display:block;position:relative;height:691.2px}
+.b-home-5{display:block;position:relative;height:65.6px}
+.b-home-6{display:block;position:relative;height:102.4px}
+.b-home-7{display:block;position:relative;height:467.2px}
 .o-home-element_17{display:block;position:absolute;top:0px;height:480px;left:0;width:100%;z-index:-99963;background-color:rgb(39, 40, 42)}
 .o-home-element_17 img{width:100%;height:100%;object-fit:cover;object-position:50% 43.9%}
 .o-home-element_18{display:block;position:absolute;top:0px;height:73.6px;left:calc(50% + -480px);width:960px;z-index:36}
 .o-home-element_18{padding:0px 0px 16px 0px;box-sizing:border-box}
 .o-home-element_18 > :nth-child(1){font-family:"Oswald", sans-serif;font-size:48px;line-height:57.6px;font-weight:700;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_21{display:block;position:absolute;top:0px;height:8px;left:calc(50% + -160px);width:320px;z-index:35;background-color:rgb(34, 176, 119)}
 .o-home-group_4{display:block;position:absolute;top:0px;height:432.8px;left:calc(50% + 31.2px);width:449.6px;z-index:31;border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_20{display:block;position:absolute;top:0px;height:432px;left:calc(50% + -480px);width:480px;z-index:30}
 .o-home-element_20 img{width:100%;height:100%;object-fit:cover;object-position:37.4% 50%}
@@ -293,10 +304,12 @@
 .o-home-element_33{display:block;position:absolute;top:0px;height:65.6px;left:calc(50% + -464px);width:960px;z-index:23}
 .o-home-element_33{padding:0px 0px 16px 0px;box-sizing:border-box}
 .o-home-element_33 > :nth-child(1){font-family:"Jost", sans-serif;font-size:38.4px;line-height:45.6px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_33 > :nth-child(1) span, .o-home-element_33 > :nth-child(1) a{font-size:38.4px;line-height:45.6px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-home-element_34{display:block;position:absolute;top:0px;height:8px;left:calc(50% + -71.2px);width:174.4px;z-index:22;background-color:rgb(34, 176, 119)}
 .o-home-element_37{display:block;position:absolute;top:0px;height:267.2px;left:calc(50% + 176px);width:304px;z-index:20;border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_37{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_37 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_37 > :nth-child(1) span, .o-home-element_37 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_37 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -304,14 +317,17 @@
 .o-home-element_36{display:block;position:absolute;top:0px;height:267.2px;left:calc(50% + -152px);width:304px;z-index:19;border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_36{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_36 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(1) span, .o-home-element_36 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(5){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(5) span, .o-home-element_36 > :nth-child(5) a{font-size:12.8px;line-height:19.2px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(6){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_35{display:block;position:absolute;top:0px;height:267.2px;left:calc(50% + -480px);width:304px;z-index:18;border-width:0.8px 0.8px 0.8px 0.8px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_35{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_35 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_35 > :nth-child(1) span, .o-home-element_35 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_35 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_35 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .site-footer.f-home{height:244px}
@@ -331,6 +347,7 @@
 .o-services-element_52{display:block;position:absolute;top:16px;height:217.6px;left:calc(50% + 24px);width:400px;z-index:38}
 .o-services-element_52{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_52 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_52 > :nth-child(1) span, .o-services-element_52 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_52 > :nth-child(2){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -346,6 +363,7 @@
 .o-services-element_54{display:block;position:absolute;top:16px;height:201.6px;left:calc(50% + 24px);width:400px;z-index:34}
 .o-services-element_54{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_54 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_54 > :nth-child(1) span, .o-services-element_54 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_54 > :nth-child(2){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -359,6 +377,7 @@
 .o-services-element_58{display:block;position:absolute;top:16px;height:160px;left:calc(50% + 24px);width:400px;z-index:30}
 .o-services-element_58{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_58 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_58 > :nth-child(1) span, .o-services-element_58 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_58 > :nth-child(2){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -372,6 +391,7 @@
 .o-services-element_62{display:block;position:absolute;top:16px;height:83.2px;left:calc(50% + 24px);width:400px;z-index:26}
 .o-services-element_62{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_62 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_62 > :nth-child(1) span, .o-services-element_62 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_62 > :nth-child(2){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_62 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_63{display:flex;position:absolute;top:244.8px;height:45.6px;left:calc(50% + 24px);width:120px;z-index:25;background-color:rgb(255, 242, 0)}
@@ -383,6 +403,7 @@
 .o-services-element_105{display:block;position:absolute;top:16px;height:348.8px;left:calc(50% + 28px);width:400px;z-index:22}
 .o-services-element_105{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_105 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_105 > :nth-child(1) span, .o-services-element_105 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_105 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -398,6 +419,7 @@
 .o-services-element_86{display:block;position:absolute;top:16px;height:176px;left:calc(50% + 28px);width:400px;z-index:18}
 .o-services-element_86{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_86 > :nth-child(1){font-family:"Jost", sans-serif;font-size:19.2px;line-height:22.4px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_86 > :nth-child(1) span, .o-services-element_86 > :nth-child(1) a{font-size:19.2px;line-height:22.4px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_86 > :nth-child(2){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(3){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(4){font-family:"Jost", sans-serif;font-size:12.8px;line-height:19.2px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -473,15 +495,19 @@
 .o-aboutus-element_41{display:block;position:absolute;top:416px;height:274px;left:calc(50% + -384px);width:768px;z-index:28}
 .o-aboutus-element_41{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_41 > :nth-child(1){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(1) span, .o-aboutus-element_41 > :nth-child(1) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(3) span, .o-aboutus-element_41 > :nth-child(3) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(5) span, .o-aboutus-element_41 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .b-aboutus-2{background-color:rgb(238, 238, 238)}
 .o-aboutus-element_48{display:block;position:absolute;top:100px;height:64px;left:0;width:100%;z-index:26}
 .o-aboutus-element_48{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-aboutus-element_48 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-aboutus-element_49{display:none}
+.o-aboutus-element_48 > :nth-child(1) span, .o-aboutus-element_48 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-aboutus-element_49{display:block;position:absolute;top:164px;height:10px;left:calc(50% + -109px);width:218px;z-index:25;background-color:rgb(34, 176, 119)}
 .o-aboutus-element_42{display:block;position:absolute;top:237px;height:260px;left:calc(50% + -384px);width:334px;z-index:23;background-color:rgb(255, 255, 255)}
 .o-aboutus-element_42{padding:30px 30px 30px 30px;box-sizing:border-box}
 .o-aboutus-element_42 > :nth-child(1){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
@@ -535,6 +561,7 @@
 .o-classiccarglass-element_66{display:block;position:absolute;top:470px;height:422px;left:calc(50% + -343px);width:685px;z-index:22}
 .o-classiccarglass-element_66{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-classiccarglass-element_66 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_66 > :nth-child(1) span, .o-classiccarglass-element_66 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-classiccarglass-element_66 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -553,6 +580,7 @@
 .o-classiccarglass-element_69{display:block;position:absolute;top:50px;height:64px;left:0;width:100%;z-index:20}
 .o-classiccarglass-element_69{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-classiccarglass-element_69 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_69 > :nth-child(1) span, .o-classiccarglass-element_69 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-classiccarglass-element_70{display:block;position:absolute;top:114px;height:10px;left:calc(50% + -109px);width:218px;z-index:19;background-color:rgb(34, 176, 119)}
 .o-classiccarglass-element_68{display:block;position:absolute;top:173px;height:446px;left:calc(50% + -373px);width:747px;z-index:17;background-color:rgba(255, 255, 255, 0);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(140, 140, 141)}
 .o-classiccarglass-element_68{background-color:transparent;border-width:0;box-shadow:none}
@@ -579,6 +607,7 @@
 .o-contactus-element_72{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-contactus-element_72{display:flex;flex-direction:column;justify-content:center}
 .o-contactus-element_72 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(1) span, .o-contactus-element_72 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -589,6 +618,7 @@
 .o-contactus-element_72 > :nth-child(9){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(10){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(11){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(11) span, .o-contactus-element_72 > :nth-child(11) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(12){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(13){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(14){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -596,6 +626,7 @@
 .o-contactus-element_74{display:block;position:absolute;top:632px;height:68px;left:calc(50% + -330px);width:660px;z-index:19}
 .o-contactus-element_74{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-contactus-element_74 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_74 > :nth-child(1) span, .o-contactus-element_74 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_73{display:block;position:absolute;top:700px;height:1031px;left:calc(50% + -330px);width:660px;z-index:18;background-color:rgb(255, 255, 255);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(204, 204, 204)}
 .o-contactus-element_73{background-color:transparent;border-width:0;box-shadow:none}
 .o-contactus-element_73 .ff-0{position:absolute;left:0px;top:44px;width:660px;height:37px;margin:0;box-sizing:border-box;background-color:rgb(255, 255, 255);border-width:1px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0;margin-bottom:0}
@@ -645,17 +676,19 @@
 .o-getfreequote-element_89 .fs{position:absolute;left:263px;top:402px;width:74px;height:44px;margin:0;box-sizing:border-box;background-color:rgb(34, 176, 119);border-width:0px;border-style:none;border-color:rgb(51, 51, 51);border-radius:0px;padding:10px 20px 10px 20px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(255, 255, 255);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .site-footer.f-getfreequote{height:622px}
 .b-home-0{display:block;position:relative;height:501px}
-.b-home-1{display:block;position:relative;height:223px}
-.b-home-2{display:block;position:relative;height:1064px}
-.b-home-3{display:block;position:relative;height:1254px}
-.b-home-4{display:block;position:relative;height:134px}
-.b-home-6{display:block;position:relative;height:972px}
-.b-home-5{display:none}
+.b-home-1{display:block;position:relative;height:134px}
+.b-home-2{display:block;position:relative;height:89px}
+.b-home-3{display:block;position:relative;height:1064px}
+.b-home-4{display:block;position:relative;height:1254px}
+.b-home-5{display:block;position:relative;height:64px}
+.b-home-6{display:block;position:relative;height:70px}
+.b-home-7{display:block;position:relative;height:972px}
 .o-home-element_17{display:block;position:absolute;top:1px;height:400px;left:0;width:100%;z-index:-99963;background-color:rgb(39, 40, 42)}
 .o-home-element_17 img{width:100%;height:100%;object-fit:cover;object-position:50% 44.2%}
 .o-home-element_18{display:block;position:absolute;top:0px;height:134px;left:calc(50% + -384px);width:768px;z-index:36}
 .o-home-element_18{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_18 > :nth-child(1){font-family:"Oswald", sans-serif;font-size:48px;line-height:57px;font-weight:700;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_21{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -109px);width:218px;z-index:35;background-color:rgb(34, 176, 119)}
 .o-home-group_4{display:block;position:absolute;top:418px;height:546px;left:calc(50% + -354px);width:707px;z-index:31;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_20{display:block;position:absolute;top:0px;height:390px;left:calc(50% + -383px);width:767px;z-index:30}
 .o-home-element_20 img{width:100%;height:100%;object-fit:cover;object-position:50% 48.8%}
@@ -704,10 +737,12 @@
 .o-home-element_33{display:block;position:absolute;top:0px;height:64px;left:0;width:100%;z-index:23}
 .o-home-element_33{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_33 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_34{display:none}
+.o-home-element_33 > :nth-child(1) span, .o-home-element_33 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-home-element_34{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -109px);width:218px;z-index:22;background-color:rgb(34, 176, 119)}
 .o-home-element_37{display:block;position:absolute;top:582px;height:240px;left:calc(50% + -384px);width:768px;z-index:20;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_37{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_37 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_37 > :nth-child(1) span, .o-home-element_37 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_37 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -715,14 +750,17 @@
 .o-home-element_36{display:block;position:absolute;top:291px;height:240px;left:calc(50% + -384px);width:768px;z-index:19;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_36{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_36 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(1) span, .o-home-element_36 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(5) span, .o-home-element_36 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(6){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_35{display:block;position:absolute;top:0px;height:240px;left:calc(50% + -384px);width:768px;z-index:18;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_35{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_35 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_35 > :nth-child(1) span, .o-home-element_35 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_35 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_35 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .site-footer.f-home{height:622px}
@@ -742,6 +780,7 @@
 .o-services-element_52{display:block;position:absolute;top:496px;height:224px;left:calc(50% + -342px);width:684px;z-index:38}
 .o-services-element_52{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_52 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_52 > :nth-child(1) span, .o-services-element_52 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_52 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -757,6 +796,7 @@
 .o-services-element_54{display:block;position:absolute;top:493px;height:200px;left:calc(50% + -341px);width:685px;z-index:34}
 .o-services-element_54{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_54 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_54 > :nth-child(1) span, .o-services-element_54 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_54 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -770,6 +810,7 @@
 .o-services-element_58{display:block;position:absolute;top:501px;height:152px;left:calc(50% + -342px);width:685px;z-index:30}
 .o-services-element_58{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_58 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_58 > :nth-child(1) span, .o-services-element_58 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_58 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -783,6 +824,7 @@
 .o-services-element_62{display:block;position:absolute;top:498px;height:104px;left:calc(50% + -342px);width:685px;z-index:26}
 .o-services-element_62{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_62 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_62 > :nth-child(1) span, .o-services-element_62 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_62 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_62 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_63{display:flex;position:absolute;top:630px;height:53px;left:calc(50% + -341px);width:177px;z-index:25;background-color:rgb(255, 242, 0)}
@@ -794,6 +836,7 @@
 .o-services-element_105{display:block;position:absolute;top:616px;height:364px;left:calc(50% + -342px);width:685px;z-index:22}
 .o-services-element_105{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_105 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_105 > :nth-child(1) span, .o-services-element_105 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_105 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -809,6 +852,7 @@
 .o-services-element_86{display:block;position:absolute;top:492px;height:196px;left:calc(50% + -342px);width:685px;z-index:18}
 .o-services-element_86{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_86 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_86 > :nth-child(1) span, .o-services-element_86 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_86 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -885,15 +929,19 @@
 .o-aboutus-element_41{display:block;position:absolute;top:416px;height:274px;left:0;width:100%;z-index:28}
 .o-aboutus-element_41{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_41 > :nth-child(1){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(1) span, .o-aboutus-element_41 > :nth-child(1) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(3) span, .o-aboutus-element_41 > :nth-child(3) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(5) span, .o-aboutus-element_41 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .b-aboutus-2{background-color:rgb(238, 238, 238)}
 .o-aboutus-element_48{display:block;position:absolute;top:100px;height:64px;left:0;width:100%;z-index:26}
 .o-aboutus-element_48{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-aboutus-element_48 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-aboutus-element_49{display:none}
+.o-aboutus-element_48 > :nth-child(1) span, .o-aboutus-element_48 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-aboutus-element_49{display:block;position:absolute;top:164px;height:10px;left:calc(50% + -109px);width:218px;z-index:25;background-color:rgb(34, 176, 119)}
 .o-aboutus-element_42{display:block;position:absolute;top:237px;height:260px;left:0px;width:334px;z-index:23;background-color:rgb(255, 255, 255)}
 .o-aboutus-element_42{padding:30px 30px 30px 30px;box-sizing:border-box}
 .o-aboutus-element_42 > :nth-child(1){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
@@ -947,6 +995,7 @@
 .o-classiccarglass-element_66{display:block;position:absolute;top:470px;height:422px;left:calc(50% + -343px);width:685px;z-index:22}
 .o-classiccarglass-element_66{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-classiccarglass-element_66 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_66 > :nth-child(1) span, .o-classiccarglass-element_66 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-classiccarglass-element_66 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -965,6 +1014,7 @@
 .o-classiccarglass-element_69{display:block;position:absolute;top:50px;height:64px;left:0;width:100%;z-index:20}
 .o-classiccarglass-element_69{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-classiccarglass-element_69 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_69 > :nth-child(1) span, .o-classiccarglass-element_69 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-classiccarglass-element_70{display:block;position:absolute;top:114px;height:10px;left:calc(50% + -109px);width:218px;z-index:19;background-color:rgb(34, 176, 119)}
 .o-classiccarglass-element_68{display:block;position:absolute;top:173px;height:446px;left:calc(50% + -373px);width:747px;z-index:17;background-color:rgba(255, 255, 255, 0);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(140, 140, 141)}
 .o-classiccarglass-element_68{background-color:transparent;border-width:0;box-shadow:none}
@@ -991,6 +1041,7 @@
 .o-contactus-element_72{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-contactus-element_72{display:flex;flex-direction:column;justify-content:center}
 .o-contactus-element_72 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(1) span, .o-contactus-element_72 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1001,6 +1052,7 @@
 .o-contactus-element_72 > :nth-child(9){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(10){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(11){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(11) span, .o-contactus-element_72 > :nth-child(11) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(12){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(13){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(14){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1008,6 +1060,7 @@
 .o-contactus-element_74{display:block;position:absolute;top:632px;height:68px;left:calc(50% + -330px);width:660px;z-index:19}
 .o-contactus-element_74{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-contactus-element_74 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_74 > :nth-child(1) span, .o-contactus-element_74 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_73{display:block;position:absolute;top:700px;height:1031px;left:calc(50% + -330px);width:660px;z-index:18;background-color:rgb(255, 255, 255);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(204, 204, 204)}
 .o-contactus-element_73{background-color:transparent;border-width:0;box-shadow:none}
 .o-contactus-element_73 .ff-0{position:absolute;left:0px;top:44px;width:660px;height:37px;margin:0;box-sizing:border-box;background-color:rgb(255, 255, 255);border-width:1px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0;margin-bottom:0}
@@ -1057,17 +1110,19 @@
 .o-getfreequote-element_89 .fs{position:absolute;left:263px;top:402px;width:74px;height:44px;margin:0;box-sizing:border-box;background-color:rgb(34, 176, 119);border-width:0px;border-style:none;border-color:rgb(51, 51, 51);border-radius:0px;padding:10px 20px 10px 20px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(255, 255, 255);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .site-footer.f-getfreequote{height:622px}
 .b-home-0{display:block;position:relative;height:501px}
-.b-home-1{display:block;position:relative;height:223px}
-.b-home-2{display:block;position:relative;height:1064px}
-.b-home-3{display:block;position:relative;height:1254px}
-.b-home-4{display:block;position:relative;height:134px}
-.b-home-6{display:block;position:relative;height:972px}
-.b-home-5{display:none}
+.b-home-1{display:block;position:relative;height:134px}
+.b-home-2{display:block;position:relative;height:89px}
+.b-home-3{display:block;position:relative;height:1064px}
+.b-home-4{display:block;position:relative;height:1254px}
+.b-home-5{display:block;position:relative;height:64px}
+.b-home-6{display:block;position:relative;height:70px}
+.b-home-7{display:block;position:relative;height:972px}
 .o-home-element_17{display:block;position:absolute;top:1px;height:400px;left:0;width:100%;z-index:-99963;background-color:rgb(39, 40, 42)}
 .o-home-element_17 img{width:100%;height:100%;object-fit:cover;object-position:50% 43.8%}
 .o-home-element_18{display:block;position:absolute;top:0px;height:134px;left:0;width:100%;z-index:36}
 .o-home-element_18{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_18 > :nth-child(1){font-family:"Oswald", sans-serif;font-size:48px;line-height:57px;font-weight:700;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_21{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -109px);width:218px;z-index:35;background-color:rgb(34, 176, 119)}
 .o-home-group_4{display:block;position:absolute;top:418px;height:546px;left:calc(50% + -354px);width:707px;z-index:31;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_20{display:block;position:absolute;top:0px;height:390px;left:0;width:100%;z-index:-99970}
 .o-home-element_20 img{width:100%;height:100%;object-fit:cover;object-position:50% 48.8%}
@@ -1116,10 +1171,12 @@
 .o-home-element_33{display:block;position:absolute;top:0px;height:64px;left:0;width:100%;z-index:23}
 .o-home-element_33{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_33 > :nth-child(1){font-family:"Jost", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_34{display:none}
+.o-home-element_33 > :nth-child(1) span, .o-home-element_33 > :nth-child(1) a{font-size:34px;line-height:40px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-home-element_34{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -109px);width:218px;z-index:22;background-color:rgb(34, 176, 119)}
 .o-home-element_37{display:block;position:absolute;top:582px;height:240px;left:0;width:100%;z-index:20;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_37{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_37 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_37 > :nth-child(1) span, .o-home-element_37 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_37 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1127,14 +1184,17 @@
 .o-home-element_36{display:block;position:absolute;top:291px;height:240px;left:0;width:100%;z-index:19;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_36{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_36 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(1) span, .o-home-element_36 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(5) span, .o-home-element_36 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(6){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_35{display:block;position:absolute;top:0px;height:240px;left:0;width:100%;z-index:18;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_35{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_35 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_35 > :nth-child(1) span, .o-home-element_35 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_35 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-home-element_35 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .site-footer.f-home{height:622px}
@@ -1154,6 +1214,7 @@
 .o-services-element_52{display:block;position:absolute;top:496px;height:224px;left:calc(50% + -342px);width:684px;z-index:38}
 .o-services-element_52{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_52 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_52 > :nth-child(1) span, .o-services-element_52 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_52 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1169,6 +1230,7 @@
 .o-services-element_54{display:block;position:absolute;top:493px;height:200px;left:calc(50% + -341px);width:685px;z-index:34}
 .o-services-element_54{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_54 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_54 > :nth-child(1) span, .o-services-element_54 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_54 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1182,6 +1244,7 @@
 .o-services-element_58{display:block;position:absolute;top:501px;height:152px;left:calc(50% + -342px);width:685px;z-index:30}
 .o-services-element_58{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_58 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_58 > :nth-child(1) span, .o-services-element_58 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_58 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1195,6 +1258,7 @@
 .o-services-element_62{display:block;position:absolute;top:498px;height:104px;left:calc(50% + -342px);width:685px;z-index:26}
 .o-services-element_62{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_62 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_62 > :nth-child(1) span, .o-services-element_62 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_62 > :nth-child(2){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_62 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_63{display:flex;position:absolute;top:630px;height:53px;left:43px;width:177px;z-index:25;background-color:rgb(255, 242, 0)}
@@ -1206,6 +1270,7 @@
 .o-services-element_105{display:block;position:absolute;top:616px;height:364px;left:calc(50% + -342px);width:685px;z-index:22}
 .o-services-element_105{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_105 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_105 > :nth-child(1) span, .o-services-element_105 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_105 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1221,6 +1286,7 @@
 .o-services-element_86{display:block;position:absolute;top:492px;height:196px;left:calc(50% + -342px);width:685px;z-index:18}
 .o-services-element_86{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_86 > :nth-child(1){font-family:"Jost", sans-serif;font-size:24px;line-height:28px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_86 > :nth-child(1) span, .o-services-element_86 > :nth-child(1) a{font-size:24px;line-height:28px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_86 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1295,15 +1361,19 @@
 .o-aboutus-element_41{display:block;position:absolute;top:276px;height:562px;left:calc(50% + -160px);width:320px;z-index:28}
 .o-aboutus-element_41{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_41 > :nth-child(1){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(1) span, .o-aboutus-element_41 > :nth-child(1) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(3) span, .o-aboutus-element_41 > :nth-child(3) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-aboutus-element_41 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_41 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-aboutus-element_41 > :nth-child(5) span, .o-aboutus-element_41 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .b-aboutus-2{background-color:rgb(238, 238, 238)}
 .o-aboutus-element_48{display:block;position:absolute;top:50px;height:88px;left:calc(50% + -160px);width:320px;z-index:26}
 .o-aboutus-element_48{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-aboutus-element_48 > :nth-child(1){font-family:"Jost", sans-serif;font-size:26px;line-height:31px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-aboutus-element_49{display:none}
+.o-aboutus-element_48 > :nth-child(1) span, .o-aboutus-element_48 > :nth-child(1) a{font-size:26px;line-height:31px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-aboutus-element_49{display:block;position:absolute;top:138px;height:10px;left:calc(50% + -109px);width:218px;z-index:25;background-color:rgb(34, 176, 119)}
 .o-aboutus-element_42{display:block;position:absolute;top:211px;height:256px;left:calc(50% + -160px);width:320px;z-index:23;background-color:rgb(255, 255, 255)}
 .o-aboutus-element_42{padding:30px 30px 30px 30px;box-sizing:border-box}
 .o-aboutus-element_42 > :nth-child(1){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
@@ -1357,6 +1427,7 @@
 .o-classiccarglass-element_66{display:block;position:absolute;top:254px;height:706px;left:calc(50% + -160px);width:320px;z-index:22}
 .o-classiccarglass-element_66{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-classiccarglass-element_66 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_66 > :nth-child(1) span, .o-classiccarglass-element_66 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-classiccarglass-element_66 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-classiccarglass-element_66 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1375,6 +1446,7 @@
 .o-classiccarglass-element_69{display:block;position:absolute;top:50px;height:54px;left:calc(50% + -160px);width:320px;z-index:20}
 .o-classiccarglass-element_69{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-classiccarglass-element_69 > :nth-child(1){font-family:"Jost", sans-serif;font-size:26px;line-height:31px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-classiccarglass-element_69 > :nth-child(1) span, .o-classiccarglass-element_69 > :nth-child(1) a{font-size:26px;line-height:31px;font-family:"Oswald", sans-serif;font-weight:700}
 .o-classiccarglass-element_70{display:block;position:absolute;top:104px;height:10px;left:calc(50% + -109px);width:218px;z-index:19;background-color:rgb(34, 176, 119)}
 .o-classiccarglass-element_68{display:block;position:absolute;top:162px;height:446px;left:calc(50% + -152px);width:305px;z-index:17;background-color:rgba(255, 255, 255, 0);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(140, 140, 141)}
 .o-classiccarglass-element_68{background-color:transparent;border-width:0;box-shadow:none}
@@ -1401,6 +1473,7 @@
 .o-contactus-element_72{padding:20px 10px 20px 10px;box-sizing:border-box}
 .o-contactus-element_72{display:flex;flex-direction:column;justify-content:center}
 .o-contactus-element_72 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(1) span, .o-contactus-element_72 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(2){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1411,6 +1484,7 @@
 .o-contactus-element_72 > :nth-child(9){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(128, 128, 128);text-align:left;margin-top:8px;margin-bottom:8px;border-top:1px inset rgb(128, 128, 128);border-bottom:1px inset rgb(128, 128, 128)}
 .o-contactus-element_72 > :nth-child(10){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(11){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_72 > :nth-child(11) span, .o-contactus-element_72 > :nth-child(11) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_72 > :nth-child(12){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(13){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-contactus-element_72 > :nth-child(14){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1418,6 +1492,7 @@
 .o-contactus-element_74{display:block;position:absolute;top:609px;height:64px;left:calc(50% + -140px);width:280px;z-index:19}
 .o-contactus-element_74{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-contactus-element_74 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-contactus-element_74 > :nth-child(1) span, .o-contactus-element_74 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-contactus-element_73{display:block;position:absolute;top:673px;height:1031px;left:calc(50% + -140px);width:280px;z-index:18;background-color:rgb(255, 255, 255);border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(204, 204, 204)}
 .o-contactus-element_73{background-color:transparent;border-width:0;box-shadow:none}
 .o-contactus-element_73 .ff-0{position:absolute;left:0px;top:44px;width:280px;height:37px;margin:0;box-sizing:border-box;background-color:rgb(255, 255, 255);border-width:1px;border-style:solid;border-color:rgb(204, 204, 204);border-radius:0px;padding:5px 5px 5px 5px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0;margin-bottom:0}
@@ -1467,17 +1542,19 @@
 .o-getfreequote-element_89 .fs{position:absolute;left:93px;top:402px;width:74px;height:44px;margin:0;box-sizing:border-box;background-color:rgb(34, 176, 119);border-width:0px;border-style:none;border-color:rgb(51, 51, 51);border-radius:0px;padding:10px 20px 10px 20px;font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(255, 255, 255);text-align:center;margin-top:0;margin-bottom:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .site-footer.f-getfreequote{height:1025px}
 .b-home-0{display:block;position:relative;height:351px}
-.b-home-1{display:block;position:relative;height:208px}
-.b-home-2{display:block;position:relative;height:977px}
-.b-home-3{display:block;position:relative;height:1714px}
-.b-home-4{display:block;position:relative;height:100px}
-.b-home-6{display:block;position:relative;height:1230px}
-.b-home-5{display:none}
+.b-home-1{display:block;position:relative;height:140px}
+.b-home-2{display:block;position:relative;height:68px}
+.b-home-3{display:block;position:relative;height:977px}
+.b-home-4{display:block;position:relative;height:1714px}
+.b-home-5{display:block;position:relative;height:54px}
+.b-home-6{display:block;position:relative;height:46px}
+.b-home-7{display:block;position:relative;height:1230px}
 .o-home-element_17{display:block;position:absolute;top:1px;height:300px;left:0;width:100%;z-index:-99963;background-color:rgb(39, 40, 42)}
 .o-home-element_17 img{width:100%;height:100%;object-fit:cover;object-position:0% 50%}
 .o-home-element_18{display:block;position:absolute;top:0px;height:140px;left:calc(50% + -160px);width:320px;z-index:36}
 .o-home-element_18{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_18 > :nth-child(1){font-family:"Oswald", sans-serif;font-size:34px;line-height:40px;font-weight:700;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
+.o-home-element_21{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -99px);width:199px;z-index:35;background-color:rgb(34, 176, 119)}
 .o-home-group_4{display:block;position:absolute;top:301px;height:626px;left:calc(50% + -155px);width:311px;z-index:31;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_20{display:block;position:absolute;top:0px;height:275px;left:calc(50% + -159px);width:319px;z-index:30}
 .o-home-element_20 img{width:100%;height:100%;object-fit:cover;object-position:0% 50%}
@@ -1526,10 +1603,12 @@
 .o-home-element_33{display:block;position:absolute;top:0px;height:54px;left:calc(50% + -160px);width:320px;z-index:23}
 .o-home-element_33{padding:0px 0px 20px 0px;box-sizing:border-box}
 .o-home-element_33 > :nth-child(1){font-family:"Jost", sans-serif;font-size:26px;line-height:31px;font-weight:400;color:rgb(39, 40, 42);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_34{display:none}
+.o-home-element_33 > :nth-child(1) span, .o-home-element_33 > :nth-child(1) a{font-size:26px;line-height:31px;font-family:"Oswald", sans-serif;font-weight:700}
+.o-home-element_34{display:block;position:absolute;top:0px;height:10px;left:calc(50% + -109px);width:218px;z-index:22;background-color:rgb(34, 176, 119)}
 .o-home-element_37{display:block;position:absolute;top:776px;height:354px;left:calc(50% + -160px);width:320px;z-index:20;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_37{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_37 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_37 > :nth-child(1) span, .o-home-element_37 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_37 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_37 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1537,14 +1616,17 @@
 .o-home-element_36{display:block;position:absolute;top:412px;height:330px;left:calc(50% + -160px);width:320px;z-index:19;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_36{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_36 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(1) span, .o-home-element_36 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_36 > :nth-child(5){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_36 > :nth-child(5) span, .o-home-element_36 > :nth-child(5) a{font-size:16px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_36 > :nth-child(6){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_35{display:block;position:absolute;top:0px;height:354px;left:calc(50% + -160px);width:320px;z-index:18;border-width:1px 1px 1px 1px;border-style:solid;border-color:rgb(34, 176, 119)}
 .o-home-element_35{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_35 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-home-element_35 > :nth-child(1) span, .o-home-element_35 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-home-element_35 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_35 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .site-footer.f-home{height:1025px}
@@ -1564,6 +1646,7 @@
 .o-services-element_52{display:block;position:absolute;top:248px;height:336px;left:calc(50% + -160px);width:320px;z-index:38}
 .o-services-element_52{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_52 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_52 > :nth-child(1) span, .o-services-element_52 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_52 > :nth-child(2){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_52 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1579,6 +1662,7 @@
 .o-services-element_54{display:block;position:absolute;top:252px;height:360px;left:calc(50% + -160px);width:320px;z-index:34}
 .o-services-element_54{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_54 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_54 > :nth-child(1) span, .o-services-element_54 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_54 > :nth-child(2){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_54 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1592,6 +1676,7 @@
 .o-services-element_58{display:block;position:absolute;top:249px;height:216px;left:calc(50% + -160px);width:320px;z-index:30}
 .o-services-element_58{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_58 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_58 > :nth-child(1) span, .o-services-element_58 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_58 > :nth-child(2){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_58 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1605,6 +1690,7 @@
 .o-services-element_62{display:block;position:absolute;top:244px;height:120px;left:calc(50% + -160px);width:320px;z-index:26}
 .o-services-element_62{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_62 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_62 > :nth-child(1) span, .o-services-element_62 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_62 > :nth-child(2){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_62 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_63{display:flex;position:absolute;top:388px;height:57px;left:35px;width:135px;z-index:25;background-color:rgb(255, 242, 0)}
@@ -1616,6 +1702,7 @@
 .o-services-element_105{display:block;position:absolute;top:387px;height:648px;left:calc(50% + -160px);width:320px;z-index:22}
 .o-services-element_105{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_105 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_105 > :nth-child(1) span, .o-services-element_105 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_105 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_105 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1631,6 +1718,7 @@
 .o-services-element_86{display:block;position:absolute;top:247px;height:312px;left:calc(50% + -160px);width:320px;z-index:18}
 .o-services-element_86{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-services-element_86 > :nth-child(1){font-family:"Jost", sans-serif;font-size:20px;line-height:24px;font-weight:400;color:rgb(39, 40, 42);text-align:left;margin-top:0px;margin-bottom:0px}
+.o-services-element_86 > :nth-child(1) span, .o-services-element_86 > :nth-child(1) a{font-size:20px;line-height:24px;font-family:"Jost", sans-serif;font-weight:700}
 .o-services-element_86 > :nth-child(2){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(3){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-services-element_86 > :nth-child(4){font-family:"Jost", sans-serif;font-size:16px;line-height:24px;font-weight:400;color:rgb(51, 51, 51);text-align:left;margin-top:0px;margin-bottom:0px}

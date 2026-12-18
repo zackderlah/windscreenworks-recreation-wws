@@ -1419,6 +1419,15 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-home-element_21"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-3",
+          "objects": [
+            {
+              "type": "box",
               "cls": "o o-home-group_4"
             },
             {
@@ -1578,7 +1587,7 @@
           ]
         },
         {
-          "cls": "band b-home-3",
+          "cls": "band b-home-4",
           "objects": [
             {
               "type": "box",
@@ -1692,7 +1701,7 @@
           ]
         },
         {
-          "cls": "band b-home-4",
+          "cls": "band b-home-5",
           "objects": [
             {
               "type": "text",
@@ -1712,7 +1721,7 @@
           ]
         },
         {
-          "cls": "band b-home-5",
+          "cls": "band b-home-6",
           "objects": [
             {
               "type": "box",
@@ -1721,7 +1730,7 @@
           ]
         },
         {
-          "cls": "band b-home-6",
+          "cls": "band b-home-7",
           "objects": [
             {
               "type": "text",
