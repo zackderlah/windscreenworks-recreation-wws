@@ -12,7 +12,7 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 |---|---|---|---|---|
 | /about-us | 2.6% (h +0%) | 3% (h +0%) | 5.9% (h +0%) | 4.9% (h +0%) |
 | /classic-car-glass | 2.8% (h +0%) | 3.1% (h +0%) | 3.3% (h +0%) | 4.8% (h +0%) |
-| /contact-us | 2% (h +0.1%) | 2.4% (h +0.1%) | 2% (h +0%) | 3% (h +0%) |
+| /contact-us | 2% (h +0.1%) | 2.4% (h +0.1%) | 2% (h +0%) | 2.8% (h +0%) |
 | /get-free-quote | 1.6% (h +0.1%) | 1.8% (h +0.1%) | 2.3% (h +0%) | 3% (h +0%) |
 | / | 1.8% (h +0%) | 2.1% (h +0%) | 2% (h +0%) | 2.9% (h +0%) |
 | /services | 4% (h +0%) | 4.5% (h +0%) | 2% (h +0%) | 6.3% (h +0%) |
@@ -24,7 +24,7 @@ Largest height difference: 0.1%. Worst pixel difference: 6.3% (/services at 390p
 - Every link on the original exists in WWS: **14 failing** (www.facebook.com/Windscreen-Works-103225028812127 /about-us@1440; www.facebook.com/Windscreen-Works-103225028812127 /about-us@390; www.facebook.com/Windscreen-Works-103225028812127 /classic-car-glass@1440; www.facebook.com/Windscreen-Works-103225028812127 /classic-car-glass@390; www.facebook.com/Windscreen-Works-103225028812127 /contact-us@1440; www.facebook.com/Windscreen-Works-103225028812127 /contact-us@390)
 - Every text block on the original is present in WWS: pass
 - Hover states match the original: pass
-- Editor view (18 page/breakpoint views): **28 hidden, 34 out of bounds** (About Us Desktop; About Us Tablet; About Us Mobile; Classic Car Glass Desktop; Classic Car Glass Tablet); 5 sections show the editor's dark stage (transparent section on a transparent page)
+- Editor view (18 page/breakpoint views): **16 hidden, 18 out of bounds** (About Us Desktop; About Us Tablet; About Us Mobile; Classic Car Glass Desktop; Classic Car Glass Mobile); 5 sections show the editor's dark stage (transparent section on a transparent page)
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
