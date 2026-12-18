@@ -316,6 +316,10 @@
           "cls": "band b-aboutus-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-aboutus-0-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-aboutus-element_39",
               "blocks": [
@@ -335,6 +339,10 @@
         {
           "cls": "band b-aboutus-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-aboutus-1-fill"
+            },
             {
               "type": "image",
               "cls": "o o-aboutus-element_40",
@@ -664,6 +672,10 @@
           "cls": "band b-classiccarglass-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-classiccarglass-0-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-classiccarglass-element_65",
               "blocks": [
@@ -683,6 +695,10 @@
         {
           "cls": "band b-classiccarglass-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-classiccarglass-1-fill"
+            },
             {
               "type": "text",
               "cls": "o o-classiccarglass-element_66",
@@ -772,6 +788,10 @@
         {
           "cls": "band b-classiccarglass-2",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-classiccarglass-2-fill"
+            },
             {
               "type": "text",
               "cls": "o o-classiccarglass-element_103",
@@ -897,6 +917,10 @@
         {
           "cls": "band b-contactus-0",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-contactus-0-fill"
+            },
             {
               "type": "text",
               "cls": "o o-contactus-element_71",
@@ -1279,6 +1303,10 @@
           "cls": "band b-getfreequote-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-getfreequote-0-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-getfreequote-element_88",
               "blocks": [
@@ -1387,6 +1415,10 @@
           "cls": "band b-home-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-home-0-fill"
+            },
+            {
               "type": "image",
               "cls": "o o-home-element_17",
               "src": "/assets/4d9b89-Windscreen-Works-Toowoomba-1.webp",
@@ -1397,6 +1429,10 @@
         {
           "cls": "band b-home-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-home-1-fill"
+            },
             {
               "type": "text",
               "cls": "o o-home-element_18",
@@ -1419,6 +1455,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-home-2-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-home-element_21"
             }
           ]
@@ -1426,6 +1466,10 @@
         {
           "cls": "band b-home-3",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-home-3-fill"
+            },
             {
               "type": "box",
               "cls": "o o-home-group_4"
@@ -1591,6 +1635,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-home-4-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-home-wSection_2"
             },
             {
@@ -1704,6 +1752,10 @@
           "cls": "band b-home-5",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-home-5-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-home-element_33",
               "blocks": [
@@ -1725,6 +1777,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-home-6-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-home-element_34"
             }
           ]
@@ -1732,6 +1788,10 @@
         {
           "cls": "band b-home-7",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-home-7-fill"
+            },
             {
               "type": "text",
               "cls": "o o-home-element_37",
@@ -1889,6 +1949,10 @@
           "cls": "band b-services-0",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-services-0-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-services-element_50",
               "blocks": [
@@ -1908,6 +1972,10 @@
         {
           "cls": "band b-services-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-services-1-fill"
+            },
             {
               "type": "box",
               "cls": "o o-services-group_10"
@@ -1998,6 +2066,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-services-2-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-services-group_11"
             },
             {
@@ -2067,6 +2139,10 @@
         {
           "cls": "band b-services-3",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-services-3-fill"
+            },
             {
               "type": "box",
               "cls": "o o-services-group_13"
@@ -2140,6 +2216,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-services-4-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-services-group_15"
             },
             {
@@ -2192,6 +2272,10 @@
         {
           "cls": "band b-services-5",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-services-5-fill"
+            },
             {
               "type": "box",
               "cls": "o o-services-group_23"
@@ -2281,6 +2365,10 @@
         {
           "cls": "band b-services-6",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-services-6-fill"
+            },
             {
               "type": "box",
               "cls": "o o-services-group_20"
