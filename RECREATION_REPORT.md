@@ -10,14 +10,14 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-us | 43.9% (h +225.9%) | 46.8% (h +225.9%) | 42.3% (h +85.9%) | 29.8% (h +22.4%) |
-| /classic-car-glass | 40.2% (h +124.7%) | 42.9% (h +124.7%) | 27.2% (h +27.7%) | 27.2% (h +15.1%) |
-| /contact-us | 27.3% (h +171.9%) | 28% (h +171.9%) | 13.9% (h +24.9%) | 11.9% (h +9.9%) |
-| /get-free-quote | 41.7% (h +159.3%) | 42.7% (h +159.3%) | 31.2% (h +55.6%) | 26.1% (h +21.8%) |
-| / | 56.7% (h +140.2%) | 58.3% (h +140.2%) | 63.7% (h +30.6%) | 54.9% (h +13.8%) |
-| /services | 38.1% (h +153.6%) | 41.5% (h +153.6%) | 30.8% (h +8.1%) | 30% (h +5.3%) |
+| /about-us | 2.6% (h +0%) | 3% (h +0%) | 2.9% (h +0%) | 3.4% (h +0%) |
+| /classic-car-glass | 2.8% (h +0%) | 3.1% (h +0%) | 3.3% (h +0%) | 4.8% (h +0%) |
+| /contact-us | 2% (h +0.1%) | 2.4% (h +0.1%) | 2% (h +0%) | 2.8% (h +0%) |
+| /get-free-quote | 1.6% (h +0.1%) | 1.8% (h +0.1%) | 2.3% (h +0%) | 3% (h +0%) |
+| / | 1.8% (h +0%) | 2.1% (h +0%) | 2.1% (h +0%) | 3% (h +0%) |
+| /services | 4% (h +0%) | 4.5% (h +0%) | 2% (h +0%) | 6.3% (h +0%) |
 
-Largest height difference: 225.9%. Worst pixel difference: 63.7% (/ at 768px).
+Largest height difference: 0.1%. Worst pixel difference: 6.3% (/services at 390px).
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
