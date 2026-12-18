@@ -14,7 +14,7 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 | /classic-car-glass | 2.8% (h +0%) | 3.1% (h +0%) | 3.3% (h +0%) | 4.8% (h +0%) |
 | /contact-us | 2% (h +0.1%) | 2.4% (h +0.1%) | 2% (h +0%) | 2.8% (h +0%) |
 | /get-free-quote | 1.6% (h +0.1%) | 1.8% (h +0.1%) | 2.3% (h +0%) | 3% (h +0%) |
-| / | 1.8% (h +0%) | 2.1% (h +0%) | 3.2% (h +0%) | 4.9% (h +0%) |
+| / | 1.8% (h +0%) | 2.1% (h +0%) | 2% (h +0%) | 2.9% (h +0%) |
 | /services | 4% (h +0%) | 4.5% (h +0%) | 2% (h +0%) | 6.3% (h +0%) |
 
 Largest height difference: 0.1%. Worst pixel difference: 6.3% (/services at 390px).
