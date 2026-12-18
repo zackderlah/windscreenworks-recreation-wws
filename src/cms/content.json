@@ -1607,25 +1607,16 @@
               "cls": "o o-home-wSection_2"
             },
             {
-              "type": "text",
-              "cls": "o o-home-element_24",
-              "blocks": [
-                {
-                  "tag": "p",
-                  "runs": [
-                    {
-                      "text": "Repair",
-                      "style": ""
-                    }
-                  ]
-                }
-              ]
+              "type": "box",
+              "cls": "o o-home-element_24__bg"
             },
             {
-              "type": "bgimage",
-              "cls": "o o-home-element_24-icon",
-              "src": "/assets/db81df-300_rb9ys7_img_5b2d1747b8ebe7b5d41ec093f1827512.webp",
-              "alt": ""
+              "type": "box",
+              "cls": "o o-home-element_30__bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-element_31__bg"
             },
             {
               "type": "text",
@@ -1650,6 +1641,27 @@
             },
             {
               "type": "text",
+              "cls": "o o-home-element_24",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Repair",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-home-element_24-icon",
+              "src": "/assets/db81df-300_rb9ys7_img_5b2d1747b8ebe7b5d41ec093f1827512.webp",
+              "alt": ""
+            },
+            {
+              "type": "text",
               "cls": "o o-home-element_31",
               "blocks": [
                 {
@@ -1668,6 +1680,14 @@
               "cls": "o o-home-element_31-icon",
               "src": "/assets/df2076-600_rb9ys7_img_f87cdc92fce48ee2c01f4e573d8d8910.webp",
               "alt": ""
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-element_32__bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-element_109__bg"
             },
             {
               "type": "text",
