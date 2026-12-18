@@ -14,10 +14,10 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 | /classic-car-glass | 2.7% (h +0%) | 3.1% (h +0%) | 3.1% (h +0%) | 4.2% (h +0%) |
 | /contact-us | 2.1% (h +0.1%) | 2.6% (h +0.1%) | 2% (h +0%) | 2.6% (h +0%) |
 | /get-free-quote | 1.9% (h +0.1%) | 2.1% (h +0.1%) | 2.4% (h +0%) | 2.8% (h +0%) |
-| / | 5% (h +0%) | 5.6% (h +0%) | 10% (h +2.1%) | 13.1% (h +1.8%) |
+| / | 5% (h +0%) | 5.6% (h +0%) | 10.1% (h +2.1%) | 13.2% (h +1.8%) |
 | /services | 4% (h +0%) | 4.4% (h +0%) | 1.8% (h +0%) | 5.8% (h +0%) |
 
-Largest height difference: 2.1%. Worst pixel difference: 13.1% (/ at 390px).
+Largest height difference: 2.1%. Worst pixel difference: 13.2% (/ at 390px).
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (negative-z section backdrops need it).
