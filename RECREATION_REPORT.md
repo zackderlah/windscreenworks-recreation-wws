@@ -10,14 +10,14 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-us | 2.7% (h +0%) | 3% (h +0%) | 6.1% (h +0%) | 4.6% (h +0%) |
+| /about-us | 2.9% (h +0%) | 3.2% (h +0%) | 3.1% (h +0%) | 3.4% (h +0%) |
 | /classic-car-glass | 3% (h +0%) | 3.4% (h +0%) | 3.5% (h +0%) | 4.8% (h +0%) |
 | /contact-us | 2.2% (h +0.1%) | 2.7% (h +0.1%) | 2.1% (h +0%) | 2.8% (h +0%) |
 | /get-free-quote | 2% (h +0.1%) | 2.3% (h +0.1%) | 2.7% (h +0%) | 3% (h +0%) |
-| / | 1.9% (h +0%) | 2.1% (h +0%) | 4.8% (h +2.1%) | 5.5% (h +1.8%) |
+| / | 2% (h +0%) | 2.2% (h +0%) | 2.2% (h +0%) | 3% (h +0%) |
 | /services | 4.2% (h +0%) | 4.7% (h +0%) | 2.1% (h +0%) | 6.3% (h +0%) |
 
-Largest height difference: 2.1%. Worst pixel difference: 6.3% (/services at 390px).
+Largest height difference: 0.1%. Worst pixel difference: 6.3% (/services at 390px).
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (negative-z section backdrops need it).
