@@ -3,6 +3,10 @@
     "name": "Windscreen Works",
     "header": [
       {
+        "type": "box",
+        "cls": "o o-h-element_4__frame"
+      },
+      {
         "type": "bgimage",
         "cls": "o o-h-element_93",
         "src": "/assets/icon-4d2c1b4074.svg",
@@ -17,11 +21,20 @@
         "href": "/"
       },
       {
-        "type": "button",
-        "cls": "o o-h-element_4 btn",
-        "label": "Free Quote",
-        "href": "/get-free-quote",
-        "target": "_self"
+        "type": "text",
+        "cls": "o o-h-element_4",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Free Quote",
+                "href": "/get-free-quote",
+                "style": "text-decoration:none;color:rgb(34, 176, 119)"
+              }
+            ]
+          }
+        ]
       },
       {
         "type": "menu",
