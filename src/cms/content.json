@@ -226,31 +226,60 @@
         ]
       },
       {
-        "type": "menu",
+        "type": "text",
         "cls": "o o-f-element_7",
-        "items": [
+        "blocks": [
           {
-            "label": "Repairs",
-            "href": "/services?anchorElement=group_10&scrollMargin=135"
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Repairs",
+                "href": "/services?anchorElement=group_10&scrollMargin=135",
+                "style": "text-decoration:none"
+              }
+            ]
           },
           {
-            "label": "Windscreen Replacement",
-            "href": "/services?anchorElement=group_11&scrollMargin=135"
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Windscreen Replacement",
+                "href": "/services?anchorElement=group_11&scrollMargin=135",
+                "style": "text-decoration:none"
+              }
+            ]
           },
           {
-            "label": "Remove and Refit",
-            "href": "/services?anchorElement=group_13&scrollMargin=135"
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Remove and Refit",
+                "href": "/services?anchorElement=group_13&scrollMargin=135",
+                "style": "text-decoration:none"
+              }
+            ]
           },
           {
-            "label": "Reseals",
-            "href": "/services?anchorElement=group_15&scrollMargin=135"
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Reseals",
+                "href": "/services?anchorElement=group_15&scrollMargin=135",
+                "style": "text-decoration:none"
+              }
+            ]
           },
           {
-            "label": "Trade",
-            "href": "/services?anchorElement=group_20&scrollMargin=135"
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Trade",
+                "href": "/services?anchorElement=group_20&scrollMargin=135",
+                "style": "text-decoration:none"
+              }
+            ]
           }
-        ],
-        "icon": "/assets/icon-af15eb818d.svg"
+        ]
       },
       {
         "type": "text",
